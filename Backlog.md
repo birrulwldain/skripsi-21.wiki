@@ -69,5 +69,3 @@
 3. **Critical Path**:  
    - DP1 → DP2 → MD1 → TO1 → EV4 (alur kritis untuk MVP).  
 
-Backlog ini dapat disesuaikan dengan kompleksitas proyek dan ketersediaan sumber daya. Jika ada tugas yang perlu dipecah lebih detail, beri tahu! 🛠️
-**Saran Penggunaan Transformer untuk Spektroskopi Atom**  
